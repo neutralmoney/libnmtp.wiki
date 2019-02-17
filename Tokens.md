@@ -1,0 +1,3 @@
+Tokens are an integral part of the trail network. Though due to the heterogeneous nature of the Trail network, the tokens are more than an integer value. The tokens are comprised of two attributes, the Token ID and the amount. 
+
+__Token ID:__ This is an identifier for token. Similar to "USD" or "EUR". The ID is the address from which the token was minted. See "Minting Tokens and Mining" for more information. 
