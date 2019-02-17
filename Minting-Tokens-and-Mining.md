@@ -1,0 +1,9 @@
+Since trail is transaction network rather than a currency, anyone can create their own token in the same manner that one would create an ERC20 token on Ethereum. Mining is not needed to secure the network or to facilitate transactions. Mining is purely for generating tokens in a decentralized manner.
+
+__Creating A Token:__ To create a token one must create a special account. There are two types of accounts for producing Tokens, a central bank account, and an autonomous mint account. A central bank account is able to create a token that can be inflated (i.e. can mint new tokens after the fact) or a token that cannot be inflated (i.e. the amount produced is fixed). This is for the centralized issuance of digital currencies. An autonomous mint is a digital currency in which the tokens are disseminated in a decentralized fashion. There are three types of autonomous mints:
+
+* __Proof-of-Work (logarithmic production):__ This uses a proof of work system where the hash of the global state with a nonce value must have n number of leading zeros. It uses the Cuckoo 30 hashing algorithm. Though the reward is halved over time until no new tokens are able to be created. 
+
+* __Proof-of-Work (linear production):__ This is exactly like t he logarithmic production model except that rewards are not halved. This causes an exponential decrease in inflation every year until it approaches basically zero. 
+
+* __Hybrid:__ Unlike the other mentioned protocols, it uses proof-of-work for a set period of time to distribute the tokens, them moves into a staking based interest model. Similar to government bonds. One can stake x tokens for a series of time and then receive x + interest rate when the tokens unlock. 
