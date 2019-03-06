@@ -1,1 +1,1 @@
-Filler
+To bootstrap into the NMTP network one must choose a trusted peer that is online. The initializing node requests for the global state which is the merkle root of the entire datastore. From here the node can ask the network for a tree chunk that hashes to global state. When the node recieves the tree chunk it verifies the tree chunk and if so it starts to download accounts making sure that they hash to the specified checksums in the tree chunk. 
