@@ -6,7 +6,7 @@ NMTP strives to provide fast, secure, and private transfers of value digitally. 
 
 #### Why not use a blockchain?
 
-We decided to not use a blockchain for the pure reason that old transactions do not concern us. I couldn't possible care about the a random transaction made in 2011 on Bitcoin. So we decided for a mutable datastore model that only mutates when valid transactions are made. 
+We decided to not use a blockchain for the pure reason that old transactions do not concern us. No one really cares about the a random transaction made in 2011 on Bitcoin. So we decided for a mutable datastore model that only mutates when valid transactions are made. 
 
 #### What's up with the trusted nodes?
 
