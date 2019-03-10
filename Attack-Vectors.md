@@ -20,6 +20,6 @@ There are two attack vectors for spamming with NMTP. One is transaction spamming
 
 #### Bootstrap Poisoning  
 
-If successful this attack is extremely severe. Though for this attack to be carried out, a majority of your trusted nodes must be malicious. A malicious nodes can poison the global state response to provide a false ledger. 
+If successful this attack is extremely severe. Though for this attack to be carried out, a majority of your trusted nodes must be malicious. A malicious node can poison the global state response to provide a false ledger. 
 
 #### Severity: High
