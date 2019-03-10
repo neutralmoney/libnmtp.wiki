@@ -4,6 +4,6 @@ __Creating A Token:__ To create a token one must create a special account. There
 
 * __Proof-of-Work (logarithmic production):__ This uses a proof of work system where the hash of the global state with a nonce value must have n number of leading zeros. It uses the Cuckoo 30 hashing algorithm. Though the reward is halved over time until no new tokens are able to be created. 
 
-* __Proof-of-Work (linear production):__ This is exactly like t he logarithmic production model except that rewards are not halved. This causes an exponential decrease in inflation every year until it approaches basically zero. 
+* __Proof-of-Work (linear production):__ This is exactly like the logarithmic production model except that rewards are not halved. This causes an exponential decrease in inflation every year until it approaches basically zero. 
 
 * __Hybrid:__ Unlike the other mentioned protocols, it uses proof-of-work for a set period of time to distribute the tokens, them moves into a staking based interest model. Similar to government bonds. One can stake x tokens for a series of time and then receive x + interest rate when the tokens unlock. 
