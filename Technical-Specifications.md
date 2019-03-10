@@ -2,7 +2,7 @@ This is mainly just a list that shows what algorithms NMTP uses.
 
 **Hashing Algorithm:** Blake2b
 
-**Asymmetric Encryption:** ed25519
+**Public Key Signatures and Encryption:** ed25519
 
 **Message Propagation:** SWIM gossip protocol
 
